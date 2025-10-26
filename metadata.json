@@ -1,0 +1,5 @@
+{
+  "name": "CTI Leak Checker Repository",
+  "description": "A web application for a GitHub repository about Cyber Threat Intelligence (CTI), presenting a curated list of services to check for information leaks and data breaches.",
+  "requestFramePermissions": []
+}
